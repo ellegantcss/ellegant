@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "cypress": "^16.0.0"
+    "cypress": "^16.5.1"
   },
   "scripts": {
     "cypress:open": "cypress open",
